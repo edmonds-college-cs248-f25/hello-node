@@ -1,15 +1,13 @@
 {
-  "name": "books-service",
+  "name": "node-readline-demo",
   "version": "1.0.0",
-  "description": "Simple API for CS 248 fetch() demo",
-  "main": "books-service.js",
+  "description": "Simple Node.js demo using readline to show JS outside the browser",
+  "main": "hello.js",
+  "type": "commonjs",
   "scripts": {
-    "start": "node books-service.js"
+    "start": "node hello.js"
   },
-  "dependencies": {
-    "express": "^5.1.0"
-  },
-  "engines": {
-  "node": ">=18"
-  } 
+  "keywords": ["node", "readline", "demo"],
+  "author": "Bill McCoy",
+  "license": "MIT"
 }
